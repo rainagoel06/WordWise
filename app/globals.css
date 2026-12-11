@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #171614;
+  color: #E4D8C8;
+  font-family: var(--sans), system-ui, -apple-system, sans-serif;
+  min-height: 100vh;
+}
+
+::selection {
+  background-color: #A84F2A;
+  color: #E4D8C8;
+}
+
+:focus-visible {
+  outline: 1px solid #B08D57;
+  outline-offset: 2px;
+}
+
+@keyframes ghost {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.ghost {
+  animation: ghost 0.35s ease both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ghost {
+    animation: none;
+  }
+}
